@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lexend";
+}
+
+.box-wrap {
+    width: 100%;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(252, 251, 237);
+}
+.style-form {
+    width: 550px;
+    padding: 30px 40px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 1px 8px rgba(115, 115, 115, 0.238);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.content-text1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+.title {
+    font-size: 25px;
+    font-weight: 700;
+    color: rgba(101, 72, 20, 0.951);
+}
+.text {
+    font-size: 18px;
+    font-weight: 500;
+    color: rgba(160, 106, 6, 0.951);
+}
+.form-ip {
+    width: 100%;
+    height: 45px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid rgba(183, 127, 24, 0.737);
+}
+input, button {
+    outline: none;
+    border: none;
+}
+.button-submit {
+    width: 100%;
+    height: 60px;
+    border-radius: 10px;
+    background-color: rgba(160, 106, 6, 0.951);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+.style-card {
+    width: 550px;
+    padding: 30px 40px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 1px 8px rgba(115, 115, 115, 0.238);
+    display: none;
+}
+.content-text2 {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
